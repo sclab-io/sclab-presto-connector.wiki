@@ -26,17 +26,17 @@ $ node -v
 $ npm -v
 ~~~
 
-# 6. download centos-7-sclab-mysql-connector.tar
-https://github.com/sclab-io/sclab-mysql-connector/releases/tag/sclab-mysql-connector-0.0.1
+# 6. download centos-7-sclab-presto-connector.tar
+https://github.com/sclab-io/sclab-presto-connector/releases/tag/sclab-presto-connector-0.0.1
 
 # 7. upload and extarct-file
 ~~~bash
-tar xvf centos-7-sclab-mysql-connector.tar
+tar xvf centos-7-sclab-presto-connector.tar
 ~~~
 
 # 8. create .env.production.local
 ~~~bash
-$ cd sclab-mysql-connector
+$ cd sclab-presto-connector
 $ vi .env.production.local
 
 # Presto/Trino Connection
